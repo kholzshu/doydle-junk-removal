@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Doydle Junk Removal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="page-header">
+    <nav class="nav">
+      <a href="index.html" class="logo">Doydle <span>Junk Removal</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="dumpster-rental.html">Dumpster Rental</a></li>
+        <li><a href="junk-removal.html">Junk Removal</a></li>
+        <li><a href="trash-pickup.html">Trash Pickup</a></li>
+        <li><a href="estimates.html">Estimates</a></li>
+        <li><a href="booking.html">Book Now</a></li>
+        <li><a href="about.html">Our Team</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="page-header-content">
+      <h1>Contact Us</h1>
+      <p class="tagline">Questions, quotes, or same-day scheduling — we're here to help.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section-alt">
+      <div class="contact-grid" style="max-width: 1100px; margin: 0 auto;">
+        <div class="contact-details">
+          <h3>Get in Touch</h3>
+          <p><strong>Phone:</strong> <a href="tel:5558675309">(555) 867-5309</a></p>
+          <p><strong>Email:</strong> <a href="mailto:hello@doydlejunk.com">hello@doydlejunk.com</a></p>
+          <p><strong>Hours:</strong> Mon–Sat, 7am–7pm</p>
+          <p><strong>Office:</strong> 1420 Hauler Lane, Suite 200<br>Springfield, ST 12345</p>
+          <div class="service-area">
+            <strong>Service Area</strong>
+            <p style="margin-top: 0.5rem; margin-bottom: 0;">We serve Springfield and surrounding communities within a 40-mile radius, including Riverside, Oakdale, Millbrook, and Cedar Hills.</p>
+          </div>
+        </div>
+
+        <form data-form class="contact-details">
+          <h3>Send a Message</h3>
+          <div class="form-grid">
+            <div class="form-row">
+              <div>
+                <label for="contact-name">Name</label>
+                <input type="text" id="contact-name" name="name" required>
+              </div>
+              <div>
+                <label for="contact-phone">Phone</label>
+                <input type="tel" id="contact-phone" name="phone">
+              </div>
+            </div>
+            <div>
+              <label for="contact-email">Email</label>
+              <input type="email" id="contact-email" name="email" required>
+            </div>
+            <div>
+              <label for="contact-subject">Subject</label>
+              <select id="contact-subject" name="subject">
+                <option value="general">General Question</option>
+                <option value="estimate">Estimate Follow-Up</option>
+                <option value="booking">Booking Help</option>
+                <option value="commercial">Commercial / Property Manager</option>
+              </select>
+            </div>
+            <div>
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" required></textarea>
+            </div>
+            <button type="submit" class="btn">Send Message</button>
+            <p class="form-success" hidden>Message sent! We'll get back to you within one business day.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Quick Links</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="card-body">
+            <h3>Need a Price?</h3>
+            <p>Describe your project and get a free, no-obligation estimate — usually within the hour.</p>
+            <a href="estimates.html" class="card-link">Request estimate &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>Ready to Book?</h3>
+            <p>Reserve a pickup time or schedule a dumpster delivery online.</p>
+            <a href="booking.html" class="card-link">Book now &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>Meet the Crew</h3>
+            <p>Learn about the team behind every Doydle pickup and delivery.</p>
+            <a href="about.html" class="card-link">Our team &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div><h4>Doydle Junk Removal</h4></div>
+      <div><h4>Services</h4><ul><li><a href="dumpster-rental.html">Dumpster Rental</a></li><li><a href="junk-removal.html">Junk Removal</a></li><li><a href="trash-pickup.html">Trash Pickup</a></li></ul></div>
+      <div><h4>Get Started</h4><ul><li><a href="estimates.html">Free Estimates</a></li><li><a href="booking.html">Book Online</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="about.html">Our Team</a></li></ul></div>
+    </div>
+    <p class="footer-bottom">&copy; 2026 Doydle Junk Removal. All rights reserved.</p>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>

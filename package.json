@@ -1,0 +1,8 @@
+{
+  "name": "doydle-junk-removal",
+  "version": "1.0.0",
+  "description": "Website for Doydle Junk Removal",
+  "scripts": {
+    "start": "npx --yes serve -l 8080"
+  }
+}

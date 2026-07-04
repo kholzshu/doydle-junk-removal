@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Now — Doydle Junk Removal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="page-header">
+    <nav class="nav">
+      <a href="index.html" class="logo">Doydle <span>Junk Removal</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="dumpster-rental.html">Dumpster Rental</a></li>
+        <li><a href="junk-removal.html">Junk Removal</a></li>
+        <li><a href="trash-pickup.html">Trash Pickup</a></li>
+        <li><a href="estimates.html">Estimates</a></li>
+        <li><a href="booking.html" class="active">Book Now</a></li>
+        <li><a href="about.html">Our Team</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="page-header-content">
+      <h1>Book Your Service</h1>
+      <p class="tagline">Reserve a pickup, schedule a dumpster delivery, or set up recurring trash service.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section-alt">
+      <div class="form-section">
+        <form data-form>
+          <div class="form-grid">
+            <div class="form-row">
+              <div>
+                <label for="book-client">Client Type</label>
+                <select id="book-client" name="clientType" required>
+                  <option value="">Select client type</option>
+                  <option value="residential">Residential</option>
+                  <option value="commercial">Commercial</option>
+                </select>
+              </div>
+              <div>
+                <label for="book-service">Service Type</label>
+                <select id="book-service" name="service" required>
+                  <option value="">Select a service</option>
+                  <optgroup label="Junk Removal">
+                    <option value="junk-removal">Full-Service Junk Removal</option>
+                    <option value="box-truck">24ft Box Truck — ~1,350 cu ft</option>
+                  </optgroup>
+                  <optgroup label="Dumpster Rental">
+                    <option value="dumpster-10">Dumpster — 10 Yard / 270 cu ft (Residential)</option>
+                    <option value="dumpster-15">Dumpster — 15 Yard / 405 cu ft</option>
+                    <option value="dumpster-20">Dumpster — 20 Yard / 540 cu ft</option>
+                    <option value="dumpster-30">Dumpster — 30 Yard / 810 cu ft (Commercial)</option>
+                  </optgroup>
+                  <optgroup label="Trash Pickup">
+                    <option value="trash-one-time">Trash Pickup — One-Time</option>
+                    <option value="trash-recurring">Trash Pickup — Recurring</option>
+                  </optgroup>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div>
+                <label for="book-date">Preferred Date</label>
+                <input type="date" id="book-date" name="date" required>
+              </div>
+              <div>
+                <label for="book-time">Preferred Time</label>
+                <select id="book-time" name="time" required>
+                  <option value="morning">Morning (8am – 12pm)</option>
+                  <option value="afternoon">Afternoon (12pm – 4pm)</option>
+                  <option value="evening">Evening (4pm – 7pm)</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div>
+                <label for="book-first">First Name</label>
+                <input type="text" id="book-first" name="firstName" required>
+              </div>
+              <div>
+                <label for="book-last">Last Name</label>
+                <input type="text" id="book-last" name="lastName" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div>
+                <label for="book-phone">Phone</label>
+                <input type="tel" id="book-phone" name="phone" required>
+              </div>
+              <div>
+                <label for="book-email">Email</label>
+                <input type="email" id="book-email" name="email" required>
+              </div>
+            </div>
+            <div>
+              <label for="book-address">Service Address</label>
+              <input type="text" id="book-address" name="address" placeholder="Street, city, zip" required>
+            </div>
+            <div>
+              <label for="book-access">Access Notes</label>
+              <textarea id="book-access" name="access" placeholder="Gate codes, driveway instructions, where items are located, etc."></textarea>
+            </div>
+            <div>
+              <label for="book-items">Items / Project Description</label>
+              <textarea id="book-items" name="items" placeholder="Brief description of what we're picking up or the project generating debris..." required></textarea>
+            </div>
+            <button type="submit" class="btn" style="width: 100%;">Confirm Booking Request</button>
+            <p class="form-success" hidden>Your booking request is in! We'll call or email to confirm your appointment and final pricing.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Booking Policies</h2>
+      <div class="service-cards">
+        <article class="service-card">
+          <h3>Confirmation</h3>
+          <p>All online bookings are requests until confirmed by our dispatch team. You'll receive a confirmation call or email within 2 hours.</p>
+        </article>
+        <article class="service-card">
+          <h3>Cancellation</h3>
+          <p>Cancel or reschedule free of charge up to 24 hours before your appointment. Same-day cancellations may incur a $50 fee.</p>
+        </article>
+        <article class="service-card">
+          <h3>Payment</h3>
+          <p>We accept cash, check, and all major credit cards. Payment is due upon completion of service.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div><h4>Doydle Junk Removal</h4></div>
+      <div><h4>Services</h4><ul><li><a href="dumpster-rental.html">Dumpster Rental</a></li><li><a href="junk-removal.html">Junk Removal</a></li><li><a href="trash-pickup.html">Trash Pickup</a></li></ul></div>
+      <div><h4>Get Started</h4><ul><li><a href="estimates.html">Free Estimates</a></li><li><a href="booking.html">Book Online</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="about.html">Our Team</a></li></ul></div>
+    </div>
+    <p class="footer-bottom">&copy; 2026 Doydle Junk Removal. All rights reserved.</p>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
