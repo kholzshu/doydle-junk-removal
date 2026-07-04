@@ -1,2 +1,7 @@
 node_modules/
 .DS_Store
+
+# Xcode
+ios/**/xcuserdata/
+ios/**/*.xcuserstate
+ios/DerivedData/

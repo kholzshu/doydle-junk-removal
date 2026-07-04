@@ -1,0 +1,68 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {};
+	objectVersion = 56;
+	objects = {
+		AFD87DC0A25C4CE1821ACD1B = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = DoydleJunkRemoval.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DDD282DC041B411B83C5C0A0 = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1BD1ECD5DFF44C50B89CCE27 = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		5695427A792240B99BB96E13 = {isa = PBXFileReference; lastKnownFileType = folder; path = Web; sourceTree = "<group>"; };
+		B6AAD74B8F5E4C07956592A7 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DoydleJunkRemovalApp.swift; sourceTree = "<group>"; };
+		159BAE5AC5E2401DA1B26DA3 = {isa = PBXBuildFile; fileRef = B6AAD74B8F5E4C07956592A7; };
+		19285006CB8D495DAFBD2FF6 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		808B23F81E884D24A6B0F4A2 = {isa = PBXBuildFile; fileRef = 19285006CB8D495DAFBD2FF6; };
+		A52C9CA0FD194A2C8CDD319F = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SitePage.swift; sourceTree = "<group>"; };
+		2FCBB5C1CFC3426B81A266E1 = {isa = PBXBuildFile; fileRef = A52C9CA0FD194A2C8CDD319F; };
+		A7DD01143DA240079A0A73C0 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTab.swift; sourceTree = "<group>"; };
+		4799DFFF8C884E22B9B4197A = {isa = PBXBuildFile; fileRef = A7DD01143DA240079A0A73C0; };
+		F7864EBB503649A2B62CBAA1 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebView.swift; sourceTree = "<group>"; };
+		03643DAA54A143B2B6552D7C = {isa = PBXBuildFile; fileRef = F7864EBB503649A2B62CBAA1; };
+		92A076F417D34E229FAF876E = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebPageView.swift; sourceTree = "<group>"; };
+		AA00D17726214BEAB51387CA = {isa = PBXBuildFile; fileRef = 92A076F417D34E229FAF876E; };
+		54FB0A97BDAF4EF0995F5670 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServicesView.swift; sourceTree = "<group>"; };
+		E132EB0C2EEC4D9C83BC2816 = {isa = PBXBuildFile; fileRef = 54FB0A97BDAF4EF0995F5670; };
+		7F39A30A11CC40F6A989ED6F = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoreMenuView.swift; sourceTree = "<group>"; };
+		7FA1A4AF564C4622BD746BC1 = {isa = PBXBuildFile; fileRef = 7F39A30A11CC40F6A989ED6F; };
+		5DD9CC9C0CEC4A88ACABDF09 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
+		48CDE3E3AEC94565A839EF25 = {isa = PBXBuildFile; fileRef = 5DD9CC9C0CEC4A88ACABDF09; };
+		B796B78639434CE8AE5C0E4E = {isa = PBXBuildFile; fileRef = DDD282DC041B411B83C5C0A0; };
+		8F4398DCA0BE4D08B68ECDAB = {isa = PBXBuildFile; fileRef = 5695427A792240B99BB96E13; };
+		FB0DB6DD0D8A4D53A60D8000 = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+		618C0020D6A7434B9B1DA009 = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (
+				159BAE5AC5E2401DA1B26DA3,
+				808B23F81E884D24A6B0F4A2,
+				2FCBB5C1CFC3426B81A266E1,
+				4799DFFF8C884E22B9B4197A,
+				03643DAA54A143B2B6552D7C,
+				AA00D17726214BEAB51387CA,
+				E132EB0C2EEC4D9C83BC2816,
+				7FA1A4AF564C4622BD746BC1,
+				48CDE3E3AEC94565A839EF25
+			); runOnlyForDeploymentPostprocessing = 0; };
+		91D3F328D6B64BE6B8956190 = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (
+				B796B78639434CE8AE5C0E4E,
+				8F4398DCA0BE4D08B68ECDAB
+			); runOnlyForDeploymentPostprocessing = 0; };
+		F8F7191109EB427BB9DED0AF = {isa = PBXNativeTarget; buildConfigurationList = 6F1F411E9C04412E9E55E0FE; buildPhases = (
+			618C0020D6A7434B9B1DA009,
+			FB0DB6DD0D8A4D53A60D8000,
+			91D3F328D6B64BE6B8956190
+		); buildRules = (); dependencies = (); name = DoydleJunkRemoval; productName = DoydleJunkRemoval; productReference = AFD87DC0A25C4CE1821ACD1B; productType = "com.apple.product-type.application"; };
+		399AA2F63550402EB7660B8A = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1500; }; buildConfigurationList = DF21F17B937841ABA04AD972; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; hasScannedForEncodings = 0; knownRegions = (en, Base); mainGroup = 942FDB6CED1C4BBABC91C06E; productRefGroup = A59369A1E39E4E4EBC8133E0; projectDirPath = ""; projectRoot = ""; targets = (F8F7191109EB427BB9DED0AF); };
+		FFF5D4201FDA42DAB9DFF9EB = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; DEVELOPMENT_TEAM = ""; ENABLE_PREVIEWS = YES; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = DoydleJunkRemoval/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 17.0; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks"); MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.doydle.junkremoval; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Debug; };
+		725BC2773E624C5CAC870BF4 = {isa = XCBuildConfiguration; buildSettings = {ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon; ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor; CODE_SIGN_STYLE = Automatic; CURRENT_PROJECT_VERSION = 1; DEVELOPMENT_TEAM = ""; ENABLE_PREVIEWS = YES; GENERATE_INFOPLIST_FILE = NO; INFOPLIST_FILE = DoydleJunkRemoval/Info.plist; IPHONEOS_DEPLOYMENT_TARGET = 17.0; LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks"); MARKETING_VERSION = 1.0; PRODUCT_BUNDLE_IDENTIFIER = com.doydle.junkremoval; PRODUCT_NAME = "$(TARGET_NAME)"; SWIFT_EMIT_LOC_STRINGS = YES; SWIFT_VERSION = 5.0; TARGETED_DEVICE_FAMILY = "1,2"; }; name = Release; };
+		C7D88CA0F00B41919941DF63 = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; COPY_PHASE_STRIP = NO; DEBUG_INFORMATION_FORMAT = dwarf; ENABLE_TESTABILITY = YES; GCC_DYNAMIC_NO_PIC = NO; GCC_OPTIMIZATION_LEVEL = 0; GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)"); IPHONEOS_DEPLOYMENT_TARGET = 17.0; MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE; ONLY_ACTIVE_ARCH = YES; SDKROOT = iphoneos; SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG; SWIFT_OPTIMIZATION_LEVEL = "-Onone"; }; name = Debug; };
+		4FD676200C0549CDBE201A91 = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; COPY_PHASE_STRIP = NO; DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym"; IPHONEOS_DEPLOYMENT_TARGET = 17.0; MTL_ENABLE_DEBUG_INFO = NO; SDKROOT = iphoneos; SWIFT_COMPILATION_MODE = wholemodule; VALIDATE_PRODUCT = YES; }; name = Release; };
+		6F1F411E9C04412E9E55E0FE = {isa = XCConfigurationList; buildConfigurations = (FFF5D4201FDA42DAB9DFF9EB, 725BC2773E624C5CAC870BF4); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		DF21F17B937841ABA04AD972 = {isa = XCConfigurationList; buildConfigurations = (C7D88CA0F00B41919941DF63, 4FD676200C0549CDBE201A91); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		A59369A1E39E4E4EBC8133E0 = {isa = PBXGroup; children = (AFD87DC0A25C4CE1821ACD1B); name = Products; sourceTree = "<group>"; };
+		046D11F8825B47E4B8144BEB = {isa = PBXGroup; children = (A52C9CA0FD194A2C8CDD319F, A7DD01143DA240079A0A73C0); path = Models; sourceTree = "<group>"; };
+		38D326AF19F74DA88F177D5F = {isa = PBXGroup; children = (F7864EBB503649A2B62CBAA1, 92A076F417D34E229FAF876E, 54FB0A97BDAF4EF0995F5670, 7F39A30A11CC40F6A989ED6F); path = Views; sourceTree = "<group>"; };
+		11C98462316B43D09653D7C9 = {isa = PBXGroup; children = (5DD9CC9C0CEC4A88ACABDF09); path = Theme; sourceTree = "<group>"; };
+		57CD54C4D2EA4545A077AE7A = {isa = PBXGroup; children = (5695427A792240B99BB96E13); path = Resources; sourceTree = "<group>"; };
+		E711CEF20BE542D282350105 = {isa = PBXGroup; children = (B6AAD74B8F5E4C07956592A7, 19285006CB8D495DAFBD2FF6, 046D11F8825B47E4B8144BEB, 38D326AF19F74DA88F177D5F, 11C98462316B43D09653D7C9, 57CD54C4D2EA4545A077AE7A, DDD282DC041B411B83C5C0A0, 1BD1ECD5DFF44C50B89CCE27); path = DoydleJunkRemoval; sourceTree = "<group>"; };
+		942FDB6CED1C4BBABC91C06E = {isa = PBXGroup; children = (A59369A1E39E4E4EBC8133E0, E711CEF20BE542D282350105); sourceTree = "<group>"; };
+	};
+	rootObject = 399AA2F63550402EB7660B8A /* Project object */;
+}

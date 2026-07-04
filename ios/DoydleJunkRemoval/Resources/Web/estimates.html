@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Estimates — Doydle Junk Removal</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="page-header">
+    <nav class="nav">
+      <a href="index.html" class="logo">Doydle <span>Junk Removal</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="dumpster-rental.html">Dumpster Rental</a></li>
+        <li><a href="junk-removal.html">Junk Removal</a></li>
+        <li><a href="trash-pickup.html">Trash Pickup</a></li>
+        <li><a href="estimates.html" class="active">Estimates</a></li>
+        <li><a href="booking.html">Book Now</a></li>
+        <li><a href="about.html">Our Team</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="page-header-content">
+      <h1>Free Estimates</h1>
+      <p class="tagline">Tell us about your project — we'll send a clear, no-obligation quote, usually within the hour.</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="section section-alt">
+      <div class="form-section">
+        <form data-form>
+          <div class="form-grid">
+            <div class="form-row">
+              <div>
+                <label for="est-first">First Name</label>
+                <input type="text" id="est-first" name="firstName" required>
+              </div>
+              <div>
+                <label for="est-last">Last Name</label>
+                <input type="text" id="est-last" name="lastName" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div>
+                <label for="est-phone">Phone</label>
+                <input type="tel" id="est-phone" name="phone" required>
+              </div>
+              <div>
+                <label for="est-email">Email</label>
+                <input type="email" id="est-email" name="email" required>
+              </div>
+            </div>
+            <div class="form-row">
+              <div>
+                <label for="est-client">Client Type</label>
+                <select id="est-client" name="clientType" required>
+                  <option value="">Select client type</option>
+                  <option value="residential">Residential</option>
+                  <option value="commercial">Commercial</option>
+                </select>
+              </div>
+              <div>
+                <label for="est-service">Service Needed</label>
+                <select id="est-service" name="service" required>
+                  <option value="">Select a service</option>
+                  <option value="junk-removal">Full-Service Junk Removal</option>
+                  <option value="box-truck">24ft Box Truck (~1,350 cu ft)</option>
+                  <option value="dumpster">Dumpster Rental (270–810 cu ft)</option>
+                  <option value="trash-pickup">Trash / Bulk Pickup</option>
+                  <option value="not-sure">Not Sure — Help Me Decide</option>
+                </select>
+              </div>
+            </div>
+            <div>
+              <label for="est-address">Job Address</label>
+              <input type="text" id="est-address" name="address" placeholder="Street, city, zip" required>
+            </div>
+            <div>
+              <label for="est-items">What needs to go?</label>
+              <textarea id="est-items" name="items" placeholder="Describe the items, approximate volume, or project type (e.g. garage cleanout, kitchen remodel debris, 3 mattresses)..." required></textarea>
+            </div>
+            <div>
+              <label for="est-photos">Photo Link (optional)</label>
+              <input type="url" id="est-photos" name="photos" placeholder="Link to photos for a more accurate quote">
+            </div>
+            <div>
+              <label for="est-timeline">When do you need service?</label>
+              <select id="est-timeline" name="timeline">
+                <option value="asap">As soon as possible</option>
+                <option value="this-week">This week</option>
+                <option value="next-week">Next week</option>
+                <option value="flexible">Flexible / planning ahead</option>
+              </select>
+            </div>
+            <button type="submit" class="btn" style="width: 100%;">Request Free Estimate</button>
+            <p class="form-success" hidden>Thanks! We've received your estimate request. A Doydle team member will contact you shortly with your quote.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>What to Expect</h2>
+      <div class="steps">
+        <article class="step">
+          <div class="step-num">1</div>
+          <h3>We Review Your Request</h3>
+          <p>Our team reads your description and checks your service area.</p>
+        </article>
+        <article class="step">
+          <div class="step-num">2</div>
+          <h3>You Get a Quote</h3>
+          <p>Most estimates are returned by phone or email within 1 hour during business hours.</p>
+        </article>
+        <article class="step">
+          <div class="step-num">3</div>
+          <h3>Approve &amp; Schedule</h3>
+          <p>Happy with the price? We'll lock in your pickup or dumpster delivery date.</p>
+        </article>
+      </div>
+      <p class="section-intro" style="margin-top: 2rem;">
+        Prefer to talk to someone? Call <strong>(555) 867-5309</strong> or visit our <a href="contact.html" style="color: #16a34a;">contact page</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-grid">
+      <div><h4>Doydle Junk Removal</h4></div>
+      <div><h4>Services</h4><ul><li><a href="dumpster-rental.html">Dumpster Rental</a></li><li><a href="junk-removal.html">Junk Removal</a></li><li><a href="trash-pickup.html">Trash Pickup</a></li></ul></div>
+      <div><h4>Get Started</h4><ul><li><a href="estimates.html">Free Estimates</a></li><li><a href="booking.html">Book Online</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="about.html">Our Team</a></li></ul></div>
+    </div>
+    <p class="footer-bottom">&copy; 2026 Doydle Junk Removal. All rights reserved.</p>
+  </footer>
+  <script src="main.js"></script>
+</body>
+</html>
