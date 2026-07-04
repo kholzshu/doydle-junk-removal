@@ -21,7 +21,7 @@ struct ServicesView: View {
 
                 Section("Get Started") {
                     quickLink(.estimates, icon: "dollarsign.circle")
-                    quickLink(.booking, icon: "calendar.badge.plus")
+                    bookNowLink
                     quickLink(.contact, icon: "envelope")
                 }
             }
@@ -29,6 +29,15 @@ struct ServicesView: View {
             .listStyle(.insetGrouped)
             .scrollContentBackground(.hidden)
             .background(AppTheme.background)
+        }
+    }
+
+    private var bookNowLink: some View {
+        Button {
+            selectedTab = .book
+        } label: {
+            Label(SitePage.booking.title, systemImage: "calendar.badge.plus")
+                .foregroundStyle(AppTheme.text)
         }
     }
 

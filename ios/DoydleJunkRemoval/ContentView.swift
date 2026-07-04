@@ -11,7 +11,7 @@ struct ContentView: View {
             ServicesView(selectedTab: $selectedTab, activePage: $activePage)
                 .tabItem { Label("Services", systemImage: "shippingbox.fill") }
                 .tag(AppTab.services)
-            pageTab(tab: .book, icon: "calendar.badge.plus", label: "Book")
+            bookTab
             browseTab
         }
         .tint(AppTheme.green)
@@ -44,6 +44,12 @@ struct ContentView: View {
         }
         .tabItem { Label("Browse", systemImage: "doc.text.fill") }
         .tag(AppTab.browse)
+    }
+
+    private var bookTab: some View {
+        BookingFlowView()
+            .tabItem { Label("Book", systemImage: "calendar.badge.plus") }
+            .tag(AppTab.book)
     }
 
     @ViewBuilder

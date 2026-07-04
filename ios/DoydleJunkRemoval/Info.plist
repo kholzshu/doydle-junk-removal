@@ -27,6 +27,10 @@
 		<key>UIApplicationSupportsMultipleScenes</key>
 		<false/>
 	</dict>
+	<key>NSCameraUsageDescription</key>
+	<string>Doydle needs camera access so you can photograph junk items for your booking request.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Doydle needs photo library access so you can attach photos of junk items to your booking request.</string>
 	<key>UILaunchScreen</key>
 	<dict>
 		<key>UIColorName</key>
